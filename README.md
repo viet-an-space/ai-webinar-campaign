@@ -6,9 +6,15 @@ A B2B email campaign that takes people from webinar invitation to sales follow-u
 
 ## Why I built this
 
-I have seen this problem at my previous company. A webinar can give you a long list of attendees, and that feels like a success. But the list is big, the follow-up is slow, and everyone gets the same "thank you" email. The person who asked about the price waits just as long as the person who was only curious. By the time someone reads the questions, a good opportunity may have slipped away.
+Picture the day after a good webinar. The attendee list is long, and everyone is happy with the number.
 
-So I asked myself: what if every question was read on the same day, and each person got a follow-up that fits?
+Somewhere in that list, one person asked about the price. Another needs to hire before summer. A third was only curious. The next email they get is the same for all three: "Thank you for joining."
+
+The questions are still there, waiting in a spreadsheet. The list is big, everyone is busy, and reading it takes time. When someone finally calls the person who asked about the price, the interest may already be gone.
+
+I saw this problem at my previous company, and it stayed with me. The webinar did its job. The opportunities slipped away afterwards, in the silence.
+
+So I asked myself: **what if every question was read right away, and each person got a follow-up that fits?**
 
 This project is my answer. AI reads what people wrote, HubSpot sends the right emails, and a person steps in when it matters.
 
@@ -142,7 +148,3 @@ You are welcome to download this project and test it with your own accounts.
 ├── data/                  # Made-up contacts and attendance, with an answer key
 └── screenshots/           # The workflows and the test inbox
 ```
-
-## How I worked
-
-Claude helped me plan the project and drafted the code and the emails. I set up the tools, built the HubSpot workflows with help from HubSpot's AI assistant, reviewed the emails and ran the tests.
