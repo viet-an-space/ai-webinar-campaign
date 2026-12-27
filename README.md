@@ -1,16 +1,34 @@
+![SkillBridge](screenshots/skillbridge-banner.png)
+
 # AI-assisted webinar campaign
 
-A B2B webinar campaign that runs from invitation to sales follow-up, built with **HubSpot, n8n and Claude**.
+A B2B email campaign that takes people from webinar invitation to sales follow-up. Built with **HubSpot, n8n and Claude**.
 
-Claude reads the free text that rules cannot handle. HubSpot sends the emails. A person checks anything sensitive.
+## Why I built this
 
-> SkillBridge and all contacts are fictional. Emails went only to my own test addresses, so I report no open or click rates.
+I have seen this problem at my previous company. A webinar can give you a long list of attendees, and that feels like a success. But the list is big, the follow-up is slow, and everyone gets the same "thank you" email. The person who asked about the price waits just as long as the person who was only curious. By the time someone reads the questions, a good opportunity may have slipped away.
 
-![HubSpot workflow C sends the right follow-up after the webinar](screenshots/workflow-c-after.png)
+So I asked myself: what if every question was read on the same day, and each person got a follow-up that fits?
 
-## The problem
+This project is my answer. AI reads what people wrote, HubSpot sends the right emails, and a person steps in when it matters.
 
-After a webinar, everyone often gets the same email. A person who asked for a price waits, and a person who asked to be deleted gets a "thank you".
+## About SkillBridge
+
+SkillBridge started as a hackathon project at Junction 2026. The idea: your skills say more than your CV. For this campaign I turned it into a fictional B2B company with two products:
+
+- **Hire** helps companies find candidates by skills, not only by keywords in a CV.
+- **Grow** helps companies see the skills of their own people and move them into new roles.
+
+The webinar is called **"Hiring beyond the CV: find the skills your filters miss"**. The company details and all contacts are made up.
+
+## What it does
+
+- **Cleans the list:** removes duplicates and people without marketing consent
+- **Invites by need:** Claude reads each message and chooses Hire, Grow or Skip, so people get the invitation that fits
+- **Follows the person:** reminder, confirmation, day-before email, then "thank you" or "sorry we missed you"
+- **Finds buying signals:** questions about price, a demo or a deadline become a sales task with a draft reply
+- **Nurtures the rest:** three helpful emails, which stop when someone asks for a demo
+- **Knows when to stop:** complaints and privacy requests get no automatic email, and a person reads them first
 
 ## How it works
 
@@ -32,50 +50,66 @@ flowchart TD
     H -.->|Review| K[No email. A person reads it]
 ```
 
-If someone asks for a demo during the nurture emails, the emails stop and sales gets a task.
+**After the webinar, in HubSpot:**
 
-For testing, I shortened every waiting time in HubSpot to 5 minutes. That is why the screenshots show 5 minutes, not days.
+![HubSpot workflow C sends the right follow-up after the webinar](screenshots/workflow-c-after.png)
 
-## Design choices
+I shortened every waiting time to 5 minutes for testing, so the screenshots show minutes, not days.
 
-- **Rules first, AI second.** Consent, duplicates and attendance are decided by rules, not by AI.
-- **When in doubt, no email.** Complaints, privacy requests and broken AI answers go to a person.
-- **AI never sends its own words.** A person edits and approves the campaign emails, and sales checks every draft reply.
+## The link to account-based marketing
 
-## Privacy
+In B2B, a company buys, not one person. My test data shows why this matters. Four people from the same hotel group joined the webinar:
 
-All people in this project are fictional. Claude gets only the job title and the message, not the contact name or email address. Real contacts would also need a privacy review.
+- one needs 40 seasonal staff by May
+- two said nothing
+- one is annoyed, because they had asked to be removed from the emails
+
+Looked at one by one, these are four separate contacts. Looked at together, this is one account with a real need, and one relationship to repair before sales calls.
+
+Today the campaign works person by person. It gives sales the signals that ABM needs: who came, what they asked and how urgent it is. **My next step would be to group these signals by company**, so sales sees the whole account and marketing can plan the next message for that account.
 
 ## Results
 
-I ran the full path with my own test contact: invitation, reminder, registration, thank-you and nurture emails. Then I sent the demo form. HubSpot changed the contact to Call and made a sales task.
+I ran the main path with my own test contact, from the invitation to the demo request. The emails arrived in the right order, and the demo form created a sales task.
 
 ![The campaign emails in my test inbox](screenshots/emails-in-inbox.png)
 
+I also compared Claude's choices with an answer key:
+
 | Test | Correct |
 |---|---|
-| Segment before the webinar | 30/31 |
-| Follow-up after the webinar, test questions | 13/15 |
+| Hire, Grow or Skip, before the webinar | 30 of 31 |
+| Call, Nurture or Review, after the webinar | 13 of 15 |
 
-**A mistake I found and fixed:** in the first small test, Claude read "Do you have open positions for warehouse work?" as a company that wants to hire. It was a job seeker. The prompt never said that these messages are written *to* SkillBridge. I added that context and told Claude to check for non-buyers first. The same message is in the full contact list, so part of the 30/31 comes from that fix.
+**What went wrong first:** someone asked "Do you have open positions for warehouse work?" Claude thought it was a company that wanted to hire. It was a job seeker. I had never told Claude that these messages are written *to* SkillBridge. I added that, and it got the answer right. The same question is also in the full list, so it helped the 30 of 31.
 
-**The mistakes that are left:**
+**What is still not perfect:** after the webinar, Claude was too careful twice and chose Review. No wrong email goes out, but one of them was a warm lead who would wait longer.
 
-- "Just browsing, not buying anything right now." Claude chose Skip, the answer key says Hire.
-- "Can you show this to our leadership team in the second week of February?" Claude chose Review, the key says Call.
-- "Is the skill score explainable to a candidate who was rejected?" Claude chose Review, the key says Nurture.
+It is a small test with made-up data, and Claude helped me write the answer key. It shows that the idea works, not how it would perform with real customers.
 
-Both follow-up mistakes went to Review. No wrong email goes out, but a person has to read them, and a warm lead could wait longer.
+## What I would test next
 
-**What this does not prove:** the sample is small, the data is fictional, and Claude helped draft the answer key.
+The subject line of the invitation. "Good candidates your CV search misses" names a problem. "Webinar: hire by skills, not keywords" names the topic. I would compare registrations, not opens, because some email apps open messages automatically.
 
-## What I would test next with real contacts
+## Tech stack
 
-The invitation subject line. Version A names a problem: "Good candidates your CV search misses". Version B names the topic: "Webinar: hire by skills, not keywords". I would split the list in half at random and compare **registrations per delivered email**, not opens, because some email apps open messages automatically. I would set the end date before sending and not stop early because one version is ahead.
+- **HubSpot:** contacts, forms, ten emails and five workflows
+- **n8n:** reads the files, applies the rules and connects the tools
+- **Claude (Haiku 5.5):** reads the free text and drafts replies for sales
 
-## Run it yourself
+Claude gets only the job title and the message, not the contact name or email address. With real contacts, this would also need a privacy review.
 
-You are welcome to download this project and test it with your own accounts. You need n8n, a HubSpot account with workflows and marketing emails (a free developer test account works) and a Claude API key. One full run asks Claude 51 short questions and should cost less than $0.10.
+## Try it yourself
+
+You are welcome to download this project and test it with your own accounts.
+
+### What you need
+
+- n8n
+- A HubSpot account with workflows and marketing emails. A free developer test account works.
+- A Claude API key. One full run asks 51 short questions and should cost less than $0.10.
+
+### Steps
 
 1. **Make your own keys.** In n8n, add an Anthropic credential and a HubSpot credential. Give the HubSpot key access to contacts and contact properties only. Set a small spend limit in the Claude Console.
 2. **Import** the three files in `workflows/` into n8n and choose your credentials in the Claude and HubSpot steps. Run `0 Set up HubSpot` once.
@@ -84,20 +118,24 @@ You are welcome to download this project and test it with your own accounts. You
 5. **Test before the webinar.** Run `1 Before the webinar`, upload your copy of `1_contacts.csv` and open the Score step.
 6. **Test after the webinar.** Run `2 After the webinar`, upload your copy of `2_webinar_attendance.csv` and open the Score step.
 
-Keep it safe:
+### Keep it safe
 
 - Never put keys, form links or your copies of the data files in a repository. The `.gitignore` file blocks the usual names, but check yourself too.
 - Leave the n8n workflows unpublished and start them by hand.
 - When you are done, turn off the HubSpot workflows and delete both keys.
 
-| Folder | What is in it |
-|---|---|
-| `workflows/` | The n8n workflows: one for setup, one before and one after the webinar |
-| `hubspot-workflows.md` | How to build the five HubSpot workflows |
-| `code/` | The code from the n8n Code steps, including both prompts |
-| `emails/` | The ten campaign emails, with two subject lines each |
-| `prompts/` | A prompt for writing emails like these |
-| `data/` | Fictional contacts and attendance, with an answer key |
-| `screenshots/` | All five HubSpot workflows, one n8n workflow and the test inbox |
+## Project structure
 
-Claude helped me plan this project and drafted the code and the emails. I set up the tools, built the HubSpot workflows with help from HubSpot's own AI assistant, reviewed the emails and tested the results.
+```
+├── workflows/             # Three n8n workflows: setup, before and after the webinar
+├── hubspot-workflows.md   # How to build the five HubSpot workflows
+├── code/                  # The code and both prompts, easy to read
+├── emails/                # The ten campaign emails
+├── prompts/               # A prompt for writing emails like these
+├── data/                  # Made-up contacts and attendance, with an answer key
+└── screenshots/           # The workflows and the test inbox
+```
+
+## How I worked
+
+Claude helped me plan the project and drafted the code and the emails. I set up the tools, built the HubSpot workflows with help from HubSpot's AI assistant, reviewed the emails and ran the tests.
