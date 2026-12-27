@@ -62,18 +62,6 @@ flowchart TD
 
 I shortened every waiting time to 5 minutes for testing, so the screenshots show minutes, not days.
 
-## The link to account-based marketing
-
-In B2B, a company buys, not one person. My test data shows why this matters. Four people from the same hotel group joined the webinar:
-
-- one needs 40 seasonal staff by May
-- two said nothing
-- one is annoyed, because they had asked to be removed from the emails
-
-Looked at one by one, these are four separate contacts. Looked at together, this is one account with a real need, and one relationship to repair before sales calls.
-
-Today the campaign works person by person. It gives sales the signals that ABM needs: who came, what they asked and how urgent it is. **My next step would be to group these signals by company**, so sales sees the whole account and marketing can plan the next message for that account.
-
 ## Results
 
 I ran the main path with my own test contact, from the invitation to the demo request. The emails arrived in the right order, and the demo form created a sales task.
