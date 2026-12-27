@@ -42,15 +42,9 @@ For testing, I shortened every waiting time in HubSpot to 5 minutes. That is why
 - **When in doubt, no email.** Complaints, privacy requests and broken AI answers go to a person.
 - **AI never sends its own words.** A person edits and approves the campaign emails, and sales checks every draft reply.
 
-## Security and privacy
+## Privacy
 
-- **No keys in this repository.** The Claude and HubSpot keys are stored as n8n credentials. The HubSpot key can only read and write contacts and their properties.
-- **No real recipients.** Every contact uses an `example.com` address, which is reserved for examples. The HubSpot workflows that start from a property also check for my own address.
-- **Little personal data.** Claude gets the job title and the text the person wrote, not their name or email address. The text itself can still contain personal details.
-- **Text from strangers is not trusted.** The prompts treat it as text to sort, Claude can only choose from fixed answers, and links are removed from draft replies. One test question tries to give Claude orders.
-- **Limits.** A run stops above 100 rows, long texts are cut, and the upload forms need an n8n login.
-
-This is a demo. With real contacts it would also need a privacy review and a rule for how long data is kept.
+All people in this project are fictional. Claude sees only a job title and a message, never a name or an email address. Real contacts would also need a privacy review.
 
 ## Results
 
