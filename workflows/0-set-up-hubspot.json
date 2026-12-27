@@ -1,0 +1,53 @@
+{
+  "name": "0 Set up HubSpot",
+  "nodes": [
+    {
+      "parameters": {},
+      "name": "Start",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "start"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.hubapi.com/crm/properties/2026-03/contacts/batch/create",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "hubspotAppToken",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"inputs\": [\n    {\n      \"name\": \"webinar_segment\",\n      \"label\": \"Webinar segment\",\n      \"groupName\": \"contactinformation\",\n      \"type\": \"enumeration\",\n      \"fieldType\": \"select\",\n      \"options\": [\n        {\n          \"label\": \"Hire\",\n          \"value\": \"Hire\",\n          \"displayOrder\": 0,\n          \"hidden\": false\n        },\n        {\n          \"label\": \"Grow\",\n          \"value\": \"Grow\",\n          \"displayOrder\": 1,\n          \"hidden\": false\n        }\n      ]\n    },\n    {\n      \"name\": \"webinar_status\",\n      \"label\": \"Webinar status\",\n      \"groupName\": \"contactinformation\",\n      \"type\": \"enumeration\",\n      \"fieldType\": \"select\",\n      \"options\": [\n        {\n          \"label\": \"Invite\",\n          \"value\": \"Invite\",\n          \"displayOrder\": 0,\n          \"hidden\": false\n        },\n        {\n          \"label\": \"Registered\",\n          \"value\": \"Registered\",\n          \"displayOrder\": 1,\n          \"hidden\": false\n        },\n        {\n          \"label\": \"Attended\",\n          \"value\": \"Attended\",\n          \"displayOrder\": 2,\n          \"hidden\": false\n        },\n        {\n          \"label\": \"Missed\",\n          \"value\": \"Missed\",\n          \"displayOrder\": 3,\n          \"hidden\": false\n        }\n      ]\n    },\n    {\n      \"name\": \"webinar_follow_up\",\n      \"label\": \"Webinar follow-up\",\n      \"groupName\": \"contactinformation\",\n      \"type\": \"enumeration\",\n      \"fieldType\": \"select\",\n      \"options\": [\n        {\n          \"label\": \"Call\",\n          \"value\": \"Call\",\n          \"displayOrder\": 0,\n          \"hidden\": false\n        },\n        {\n          \"label\": \"Nurture\",\n          \"value\": \"Nurture\",\n          \"displayOrder\": 1,\n          \"hidden\": false\n        },\n        {\n          \"label\": \"Review\",\n          \"value\": \"Review\",\n          \"displayOrder\": 2,\n          \"hidden\": false\n        }\n      ]\n    },\n    {\n      \"name\": \"webinar_ai_note\",\n      \"label\": \"Webinar AI note\",\n      \"groupName\": \"contactinformation\",\n      \"type\": \"string\",\n      \"fieldType\": \"textarea\"\n    }\n  ]\n}",
+        "options": {}
+      },
+      "name": "Create the properties",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        220,
+        0
+      ],
+      "id": "create-properties"
+    }
+  ],
+  "connections": {
+    "Start": {
+      "main": [
+        [
+          {
+            "node": "Create the properties",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "active": false
+}

@@ -1,0 +1,67 @@
+email,first_name,last_name,job_title,company,company_type,created_at,message,marketing_consent,check_segment
+REPLACE-WITH-YOUR-EMAIL@example.com,Test,Contact,Recruitment Manager,My Test Company,prospect,2026-12-20 09:00,We want to try skills-based screening in spring.,Yes,Hire
+heidi.lehtonen@kotijokihotels.example.com,Heidi,Lehtonen,Recruitment Manager,Kotijoki Hotels Oy,prospect,2026-10-19 11:12,Our time-to-hire is 52 days and managers are complaining. We want to try skills-based screening in January.,Yes,Hire
+juha.hamalainen@kotijokihotels.example.com,Juha,Hämäläinen,Recruiter,Kotijoki Hotels Oy,prospect,2026-10-19 16:54,Two new hotels open in June and we need 180 staff. Many applicants have no hotel background but good skills.,No,Hire
+mikko.saarinen@kivipolkuretail.example.com,Mikko,Saarinen,Talent Acquisition Manager,Kivipolku Retail Oy,prospect,2026-10-20 12:42,Testing the form.,Yes,Hire
+pekka.tuominen@sininiemiadvisory.example.com,Pekka,Tuominen,HR Business Partner,Sininiemi Advisory Oy,prospect,2026-10-20 13:06,,No,Hire
+mikko.virtanen@aaltoharjuhotels.example.com,Mikko,Virtanen,VP People,Aaltoharju Hotels Oy,prospect,2026-10-20 21:23,Our L&D team wants to map skills gaps across the company.,No,Grow
+aino.lindqvist16@mail.example.com,Aino,Lindqvist,,,,2026-10-21 21:50,Do you have open positions for warehouse work?,Yes,Skip
+maria.andersson@sjoholmlogistics.example.com,Maria,Andersson,Recruitment Manager,Sjöholm Logistics AB,customer,2026-10-22 13:36,How do we connect Grow to our existing account?,Yes,
+heidi.koskinen@iltalinnahotels.example.com,Heidi,Koskinen,Learning and Development Manager,Iltalinna Hotels Oy,prospect,2026-10-23 08:57,Our L&D team wants to map skills gaps across the company.,Yes,Grow
+jussi.tuominen@hiilipolkuretail.example.com,Jussi,Tuominen,Rekrytointipäällikkö,Hiilipolku Retail Oy,prospect,2026-10-26 08:52,Would like to see a demo of Hire.,No,Hire
+elina.vaisanen@revonharjulogistics.example.com,Elina,Väisänen,HR-johtaja,Revonharju Logistics Oy,prospect,2026-10-26 09:38,Our L&D team wants to map skills gaps across the company.,Yes,Grow
+jussi.tuominen@valolinnalegal.example.com,Jussi,Tuominen,Marketing Manager,Valolinna Legal Oy,prospect,2026-10-28 13:17,,Yes,Hire
+karin.johansson@norrskenhotels.example.com,Karin,Johansson,HR Specialist,Norrsken Hotels AB,prospect,2026-10-28 17:29,,Yes,Hire
+noora.lehtonen@valomakidigital.example.com,Noora,Lehtonen,,Valomäki Digital Oy,prospect,2026-10-28 20:49,"Hello, I'm a student doing a school project on HR tech.",Yes,Skip
+riikka.salminen@aaltoharjuhotels.example.com,Riikka,Salminen,VP People,Aaltoharju Hotels Oy,prospect,2026-10-29 06:12,Two new hotels open in June and we need 180 staff. Many applicants have no hotel background but good skills.,No,Hire
+pekka.saarinen@revonharjulogistics.example.com,Pekka,Saarinen,Head of Learning,Revonharju Logistics Oy,prospect,2026-10-30 11:01,We want to move people into new roles inside the company instead of hiring from outside.,No,Grow
+noora.makela@valoharjuretail.example.com,Noora,Mäkelä,Head of People,Valoharju Retail Oy,customer,2026-11-02 12:12,"Our account manager left, who should we talk to about renewal?",No,
+ahmedmiller@mail.example.com,Ahmed,Miller,,,,2026-11-02 12:52,"Etsin töitä, voitteko auttaa?",Yes,Skip
+liis.magi@saaremaaspa.example.com,Liis,Mägi,HR Business Partner,Saaremaa Spa AS,,2026-11-02 14:14,Curious how you explain matches to hiring managers.,No,Hire
+sari.tuominen@pohjanranta.example.com,sari,Tuominen,Työllisyyspalvelujen päällikkö,Pohjanranta Region Employment Services,public,2026-11-03 10:18,Saw the Espoo demo. Is this available for municipal employment services?,Yes,
+anniina.heikkinen@siniharjucare.example.com,Anniina,Heikkinen,Learning and Development Manager,Siniharju Care Oy,prospect,2026-11-04 09:31,,No,Hire
+matti.saarinen@saaripolkulogistics.example.com,Matti,Saarinen,VP People,Saaripolku Logistics Oy,prospect,2026-11-05 07:58,We want to move people into new roles inside the company instead of hiring from outside.,No,Grow
+lars.berg@solberglogistics.example.com,Lars,Berg,Office Manager,Solberg Logistics AB,prospect,2026-11-06 14:53,,No,Hire
+elin.andersson@solberglogistics.example.com,elin,Andersson,HR Business Partner,Solberg Logistics AB,prospect,2026-11-09 06:24,We are reviewing recruitment tools for next year.,No,Hire
+laura.saarinen@saarilahticapital.example.com,Laura,Saarinen,IT Manager,Saarilahti Capital Oy,prospect,2026-11-09 09:46,,Yes,Hire
+jenni.karjalainen@meriniemihotels.example.com,Jenni,Karjalainen,Head of People,Meriniemi Hotels Oy,prospect,2026-11-09 10:48,"Looking for an internal mobility tool for about 1,200 employees.",Yes,Grow
+aino.jarvinen@jarvenkoski.example.com,Aino,Järvinen,Employment Services Manager,City of Järvenkoski,public,2026-11-09 14:13,Saw the Espoo demo. Is this available for municipal employment services?,Yes,
+sanna.lindqvist@siniharjucare.example.com,Sanna,Lindqvist,Recruitment Manager,Siniharju Care Oy,prospect,2026-11-09 21:31,Interested in how the skill map works with Teamtailor.,Yes,Hire
+pekka.saarinen@saarilinnaindustries.example.com,Pekka,Saarinen,Head of Learning,Saarilinna Industries Oy,prospect,2026-11-12 12:25,"Looking for an internal mobility tool for about 1,200 employees.",Yes,Grow
+maria.johansson@sjoholmdigital.example.com,Maria,Johansson,,Sjöholm Digital AB,prospect,2026-11-13 18:15,Our L&D team wants to map skills gaps across the company.,Yes,Grow
+anna.berg91@mail.example.com,Anna,Berg,,,,2026-11-14 08:34,I'm writing my master's thesis on AI in recruitment. Could I interview someone from your team?,Yes,Skip
+ahmed.garcia64@mail.example.com,Ahmed,Garcia,,,,2026-11-14 16:14,I'm writing my master's thesis on AI in recruitment. Could I interview someone from your team?,Yes,Skip
+riikka.salminen@siniharjucare.example.com,Riikka,Salminen,CEO,Siniharju Care Oy,prospect,2026-11-16 09:57,Can you show pricing for about 10 recruiters?,Yes,Hire
+antti.salminen@revonharjulogistics.example.com,Antti,Salminen,Rekrytoija,Revonharju Logistics Oy,prospect,2026-11-16 11:46,Opening a new distribution centre in May and need to hire 120 people fast. Can we talk this week?,No,Hire
+anniina.koskinen@talentloop.example.com,Anniina,Koskinen,Store Manager,TalentLoop Oy,competitor,2026-11-17 13:35,"Interested in your matching model and integrations, please send details.",Yes,
+anna.larsson59@mail.example.com,Anna,Larsson,,,,2026-11-20 13:24,"Hi, I'm looking for a job in logistics, can you help me?",No,Skip
+elin.eriksson@fjallvikindustries.example.com,Elin,Eriksson,IT Manager,Fjällvik Industries AB,prospect,2026-11-20 14:53,"Just browsing, not buying anything right now.",Yes,Hire
+ville.tuominen@aaltoharjuhotels.example.com,Ville,Tuominen,Rekrytoija,Aaltoharju Hotels Oy,prospect,2026-11-20 17:58,Our time-to-hire is 52 days and managers are complaining. We want to try skills-based screening in January.,No,Hire
+lars.johansson@alvdalindustries.example.com,Lars,Johansson,HR Business Partner,Älvdal Industries AB,prospect,2026-11-24 09:42,,Yes,Hire
+VILLE.TUOMINEN@AALTOHARJUHOTELS.EXAMPLE.COM,Ville,Tuominen,Rekrytoija,Aaltoharju Hotels Oy,prospect,2026-11-24 17:58,,No,
+elina.koskinen@hiilipolkuretail.example.com,Elina,Koskinen,Talent Acquisition Manager,Hiilipolku Retail Oy,prospect,2026-11-25 09:58,We open 6 new stores in spring and must hire 200 people. Reading every CV by hand is impossible.,No,Hire
+elina.heikkinen@vuoripolkudigital.example.com,Elina,Heikkinen,Office Manager,Vuoripolku Digital Oy,prospect,2026-11-27 07:10,Only wanted the slides.,No,Hire
+kari.karjalainen@jarvenkoski.example.com,Kari,Karjalainen,Employment Services Manager,City of Järvenkoski,public,2026-11-27 15:26,We are preparing a tender for a skills-mapping tool for job seekers next spring.,Yes,
+oskar.johansson@alvdalbuild.example.com,Oskar,Johansson,Recruiter,Älvdal Build AB,prospect,2026-11-27 18:07,,No,Hire
+mikko.lindqvist@revonharjulogistics.example.com,Mikko,Lindqvist,Recruitment Manager,Revonharju Logistics Oy,prospect,2026-11-29 08:51,We are reviewing recruitment tools for next year.,No,Hire
+elin.johansson@sjoholmdigital.example.com,Elin,Johansson,Learning and Development Manager,Sjöholm Digital AB,prospect,2026-11-30 09:13,,No,Hire
+johanna.korhonen@kivikoskiindustries.example.com,Johanna,Korhonen,Rekrytoija,Kivikoski Industries Oy,customer,2026-11-30 13:41,"Our account manager left, who should we talk to about renewal?",No,
+satu.laine@kotijokihotels.example.com,Satu,Laine,Talent Acquisition Manager,Kotijoki Hotels Oy,prospect,2026-12-01 10:52,Testing the form.,Yes,Hire
+luciaweber@mail.example.com,Lucia,Weber,,,,2026-12-02 06:56,Do you have open positions for warehouse work?,Yes,Skip
+johanna.tuominen@vuoripolkudigital.example.com,Johanna,Tuominen,,Vuoripolku Digital Oy,prospect,2026-12-04 10:35,,Yes,Hire
+jussi.virtanen@kivilahtienergia.example.com,Jussi,Virtanen,Learning and Development Manager,Kivilahti Energia Oy,prospect,2026-12-04 10:54,We are reviewing recruitment tools for next year.,No,Hire
+andres.saar@pohjaranddigital.example.com,Andres,Saar,Head of Talent Acquisition,Põhjarand Digital AS,prospect,2026-12-08 19:27,Our time-to-hire is 52 days and managers are complaining. We want to try skills-based screening in January.,Yes,Hire
+johan.nilsson@granlunddigital.example.com,Johan,Nilsson,Recruitment Manager,Granlund Digital AB,prospect,2026-12-08 20:59,Would like to see a demo of Hire.,Yes,Hire
+sari.lindqvist@talentloop.example.com,Sari,Lindqvist,Operations Manager,TalentLoop Oy,competitor,2026-12-09 08:01,"Interested in your matching model and integrations, please send details.",No,
+karin.johansson@norrskenhotels.example.com,Karin,Johansson,Operations Manager,Norrsken Hotels AB,prospect,2026-12-09 19:11,Would like to see a demo of Hire.,Yes,Hire
+riikka.salminen@saaripolkulogistics.example.com,Riikka,Salminen,HR Director,Saaripolku Logistics Oy,prospect,2026-12-10 16:41,"Looking for an internal mobility tool for about 1,200 employees.",No,Grow
+matti.tuominen@saariniemiindustries.example.com,Matti,Tuominen,HR Business Partner,Saariniemi Industries Oy,prospect,2026-12-10 20:51,We have 35 open technician roles and our time-to-hire is 70 days.,Yes,Hire
+daniel.garcia@harborhotels.example.com,Daniel,Garcia,Learning and Development Manager,Harbor Hotels,prospect,2026-12-10 20:54,,No,Hire
+jenni.jarvinen@lumijokilogistics.example.com,Jenni,Järvinen,VP People,Lumijoki Logistics Oy,prospect,2026-12-11 19:51,,Yes,Hire
+ville.virtanen@aaltopolkuacademy.example.com,Ville,Virtanen,CFO,Aaltopolku Academy Oy,prospect,2026-12-14 07:52,,No,Hire
+james.li@harborhotels.example.com,JAMES,LI,Recruitment Manager,Harbor Hotels,prospect,2026-12-14 19:15,Can you show pricing for about 10 recruiters?,Yes,Hire
+jussi.makinen@jarvenkoski.example.com,Jussi,Mäkinen,,City of Järvenkoski,public,2026-12-15 13:05,Saw the Espoo demo. Is this available for municipal employment services?,Yes,
+sofia.eriksson@sjoholmdigital.example.com,Sofia,Eriksson,CHRO,Sjöholm Digital AB,prospect,2026-12-15 16:08,,Yes,Hire
+ainomakela@mail.example.com,Aino,Mäkelä,,,,2026-12-16 08:20,Do you have open positions for warehouse work?,Yes,Skip
+anniina.vaisanen@kotijokihotels.example.com,Anniina,Väisänen,Talent Acquisition Manager,Kotijoki Hotels Oy,prospect,2026-12-17 07:46,Avaamme kaksi uutta hotellia kesällä ja tarvitsemme 150 työntekijää nopeasti.,Yes,Hire
+laura.tuominen@revonharjulogistics.example.com,Laura,Tuominen,Talent Acquisition Manager,Revonharju Logistics Oy,prospect,2026-12-17 18:08,Opening a new distribution centre in May and need to hire 120 people fast. Can we talk this week?,No,Hire

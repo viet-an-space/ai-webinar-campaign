@@ -1,0 +1,7 @@
+# Private files that must never be published
+my-test-files*/
+.env*
+*.key
+*.pem
+credentials*.json
+.DS_Store
