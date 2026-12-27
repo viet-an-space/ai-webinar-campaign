@@ -44,7 +44,7 @@ For testing, I shortened every waiting time in HubSpot to 5 minutes. That is why
 
 ## Privacy
 
-All people in this project are fictional. Claude sees only a job title and a message, never a name or an email address. Real contacts would also need a privacy review.
+All people in this project are fictional. Claude gets only the job title and the message, not the contact name or email address. Real contacts would also need a privacy review.
 
 ## Results
 
