@@ -87,9 +87,16 @@ I also compared Claude's choices with an answer key:
 
 It is a small test with made-up data, and Claude helped me write the answer key. It shows that the idea works, not how it would perform with real customers.
 
-## What I would test next
+## What I would test next with real contacts
 
-The subject line of the invitation. "Good candidates your CV search misses" names a problem. "Webinar: hire by skills, not keywords" names the topic. I would compare registrations, not opens, because some email apps open messages automatically.
+**Short review:** the workflows run from start to finish, and Claude is good at sorting short messages. What I cannot know from made-up data is how real people react to the emails.
+
+If you want to take this further, I suggest these tests, one at a time:
+
+1. **The invitation subject line.** Send "Good candidates your CV search misses" (a problem) to one half of the list and "Webinar: hire by skills, not keywords" (the topic) to the other half. Compare registrations, not opens, because some email apps open messages automatically.
+2. **The speed of follow-up.** Measure how long it takes from a buying question to the first reply from sales, before and after using the campaign.
+3. **Claude's choices on your own messages.** Let a colleague label 50 real questions first, then compare. Check that you are allowed to use the data this way.
+4. **The account view.** Group attendees by company and ask sales if it helps them choose who to contact first.
 
 ## Tech stack
 
